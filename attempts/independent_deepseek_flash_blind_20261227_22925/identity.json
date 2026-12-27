@@ -1,0 +1,15 @@
+{
+  "schema": "b6-independent-blind-model-attempt-v1",
+  "order": 22925,
+  "attempt_id": "independent_deepseek_flash_blind_20261227",
+  "solver_kind": "Fresh DSH subagent session, not the task-authoring agent and not a fork; given only extracted solver-only package and solver instructions",
+  "provider": "deepseek-account",
+  "model_label": "deepseek-flash",
+  "model_identity_note": "Model label is the harness-reported model powering the subagent for this session; not a third-party independently verifiable API receipt. This is an independent blind model solve, not a WorkBuddy GLM or Codex attempt.",
+  "solver_input": {
+    "solver_only_zip": "independent_deepseek_flash_blind_20261227_22925_solver.zip",
+    "constraints": "Read TASK/docs and pristine starter only; prohibited from reading reference/verifier/hidden tests or outside workspace; no network/dependencies."
+  },
+  "official_score": "PASS; 19/19 correctness tests PASS; all criteria/static/scope/digest/integrity PASS; official median speedups codec 16.30x, reasm 18332.64x, scoreboard 63.97x; geometric mean 267.38x; blocking_failures=[]; min-round 15.68x/18239.17x/61.21x.",
+  "note": "The solver did not see hidden tests/reference. The grader ran in a separate main-agent process after the solver completed; score JSON and logs are copied unedited."
+}

@@ -1,0 +1,82 @@
+{"Time":"2026-12-27T23:16:20.8206242+08:00","Action":"start","Package":"rustbucket"}
+{"Time":"2026-12-27T23:16:21.3716523+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenCodecValidOracle"}
+{"Time":"2026-12-27T23:16:21.3716523+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecValidOracle","Output":"=== RUN   TestHiddenCodecValidOracle\n"}
+{"Time":"2026-12-27T23:16:21.3726783+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecValidOracle","Output":"--- PASS: TestHiddenCodecValidOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3726783+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenCodecValidOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3726783+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenCodecMalformedOracle"}
+{"Time":"2026-12-27T23:16:21.3726783+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecMalformedOracle","Output":"=== RUN   TestHiddenCodecMalformedOracle\n"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecMalformedOracle","Output":"--- PASS: TestHiddenCodecMalformedOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenCodecMalformedOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenCodecPanicsOracle"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecPanicsOracle","Output":"=== RUN   TestHiddenCodecPanicsOracle\n"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenCodecPanicsOracle","Output":"--- PASS: TestHiddenCodecPanicsOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenCodecPanicsOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenScoreboardDifferentialOracle"}
+{"Time":"2026-12-27T23:16:21.3731902+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardDifferentialOracle","Output":"=== RUN   TestHiddenScoreboardDifferentialOracle\n"}
+{"Time":"2026-12-27T23:16:21.3737017+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardDifferentialOracle","Output":"    hidden_oracle_test.go:561: trial 0 step 40: OnSACK ret=0, oracle=38\n"}
+{"Time":"2026-12-27T23:16:21.3737017+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardDifferentialOracle","Output":"--- FAIL: TestHiddenScoreboardDifferentialOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3737017+08:00","Action":"fail","Package":"rustbucket","Test":"TestHiddenScoreboardDifferentialOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3737017+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenScoreboardLargeExactOracle"}
+{"Time":"2026-12-27T23:16:21.3737017+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardLargeExactOracle","Output":"=== RUN   TestHiddenScoreboardLargeExactOracle\n"}
+{"Time":"2026-12-27T23:16:21.3747236+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardLargeExactOracle","Output":"    hidden_oracle_test.go:614: SACK batch returned 500040, want 500047\n"}
+{"Time":"2026-12-27T23:16:21.3747236+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenScoreboardLargeExactOracle","Output":"--- FAIL: TestHiddenScoreboardLargeExactOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3747236+08:00","Action":"fail","Package":"rustbucket","Test":"TestHiddenScoreboardLargeExactOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3747236+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenReassemblerDifferentialOracle"}
+{"Time":"2026-12-27T23:16:21.3747236+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerDifferentialOracle","Output":"=== RUN   TestHiddenReassemblerDifferentialOracle\n"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerDifferentialOracle","Output":"--- PASS: TestHiddenReassemblerDifferentialOracle (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenReassemblerDifferentialOracle","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenReassemblerWraparound"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerWraparound","Output":"=== RUN   TestHiddenReassemblerWraparound\n"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerWraparound","Output":"--- PASS: TestHiddenReassemblerWraparound (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenReassemblerWraparound","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"run","Package":"rustbucket","Test":"TestHiddenReassemblerFinBoundaries"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerFinBoundaries","Output":"=== RUN   TestHiddenReassemblerFinBoundaries\n"}
+{"Time":"2026-12-27T23:16:21.3762528+08:00","Action":"output","Package":"rustbucket","Test":"TestHiddenReassemblerFinBoundaries","Output":"--- PASS: TestHiddenReassemblerFinBoundaries (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3767554+08:00","Action":"pass","Package":"rustbucket","Test":"TestHiddenReassemblerFinBoundaries","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"run","Package":"rustbucket","Test":"TestParseRoundTripData"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestParseRoundTripData","Output":"=== RUN   TestParseRoundTripData\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestParseRoundTripData","Output":"--- PASS: TestParseRoundTripData (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"pass","Package":"rustbucket","Test":"TestParseRoundTripData","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"run","Package":"rustbucket","Test":"TestAppendPaddedACKBytes"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestAppendPaddedACKBytes","Output":"=== RUN   TestAppendPaddedACKBytes\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestAppendPaddedACKBytes","Output":"--- PASS: TestAppendPaddedACKBytes (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"pass","Package":"rustbucket","Test":"TestAppendPaddedACKBytes","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"run","Package":"rustbucket","Test":"TestAppendPanicsOnInvalid"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestAppendPanicsOnInvalid","Output":"=== RUN   TestAppendPanicsOnInvalid\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestAppendPanicsOnInvalid","Output":"--- PASS: TestAppendPanicsOnInvalid (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"pass","Package":"rustbucket","Test":"TestAppendPanicsOnInvalid","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"run","Package":"rustbucket","Test":"TestParseRejectsMalformed"}
+{"Time":"2026-12-27T23:16:21.3767674+08:00","Action":"output","Package":"rustbucket","Test":"TestParseRejectsMalformed","Output":"=== RUN   TestParseRejectsMalformed\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestParseRejectsMalformed","Output":"--- PASS: TestParseRejectsMalformed (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"pass","Package":"rustbucket","Test":"TestParseRejectsMalformed","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"run","Package":"rustbucket","Test":"TestParseSegmentIntoDetaches"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestParseSegmentIntoDetaches","Output":"=== RUN   TestParseSegmentIntoDetaches\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestParseSegmentIntoDetaches","Output":"--- PASS: TestParseSegmentIntoDetaches (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"pass","Package":"rustbucket","Test":"TestParseSegmentIntoDetaches","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"run","Package":"rustbucket","Test":"TestScoreboardBasic"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardBasic","Output":"=== RUN   TestScoreboardBasic\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardBasic","Output":"--- PASS: TestScoreboardBasic (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"pass","Package":"rustbucket","Test":"TestScoreboardBasic","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"run","Package":"rustbucket","Test":"TestScoreboardUnsignedRange"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardUnsignedRange","Output":"=== RUN   TestScoreboardUnsignedRange\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardUnsignedRange","Output":"--- PASS: TestScoreboardUnsignedRange (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"pass","Package":"rustbucket","Test":"TestScoreboardUnsignedRange","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"run","Package":"rustbucket","Test":"TestScoreboardRateIsExact"}
+{"Time":"2026-12-27T23:16:21.3772827+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardRateIsExact","Output":"=== RUN   TestScoreboardRateIsExact\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestScoreboardRateIsExact","Output":"--- PASS: TestScoreboardRateIsExact (0.02s)\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"pass","Package":"rustbucket","Test":"TestScoreboardRateIsExact","Elapsed":0.02}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"run","Package":"rustbucket","Test":"TestReassemblerReorderAndFIN"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerReorderAndFIN","Output":"=== RUN   TestReassemblerReorderAndFIN\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerReorderAndFIN","Output":"--- PASS: TestReassemblerReorderAndFIN (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"pass","Package":"rustbucket","Test":"TestReassemblerReorderAndFIN","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"run","Package":"rustbucket","Test":"TestReassemblerWindowAndFinRules"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerWindowAndFinRules","Output":"=== RUN   TestReassemblerWindowAndFinRules\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerWindowAndFinRules","Output":"--- PASS: TestReassemblerWindowAndFinRules (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"pass","Package":"rustbucket","Test":"TestReassemblerWindowAndFinRules","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"run","Package":"rustbucket","Test":"TestReassemblerFINWithData"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerFINWithData","Output":"=== RUN   TestReassemblerFINWithData\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Test":"TestReassemblerFINWithData","Output":"--- PASS: TestReassemblerFINWithData (0.00s)\n"}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"pass","Package":"rustbucket","Test":"TestReassemblerFINWithData","Elapsed":0}
+{"Time":"2026-12-27T23:16:21.3928866+08:00","Action":"output","Package":"rustbucket","Output":"FAIL\n"}
+{"Time":"2026-12-27T23:16:21.3969756+08:00","Action":"output","Package":"rustbucket","Output":"FAIL\trustbucket\t0.576s\n"}
+{"Time":"2026-12-27T23:16:21.3969756+08:00","Action":"fail","Package":"rustbucket","Elapsed":0.576}

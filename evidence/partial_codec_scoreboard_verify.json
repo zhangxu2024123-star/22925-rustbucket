@@ -1,0 +1,227 @@
+{
+  "_baseline_warmup_ok": true,
+  "baseline_build_exit": 0,
+  "benchmark": {
+    "aggregate_speedup": 8.766,
+    "aggregate_threshold": 5.0,
+    "baseline_median_ns": {
+      "codec": 103730300,
+      "reasm": 928207600,
+      "scoreboard": 127916100
+    },
+    "baseline_warmup": {
+      "codec": {
+        "digest": "d2396ee30a6aa583",
+        "ns": 106201500
+      },
+      "reasm": {
+        "digest": "e2a77d7d055bb9ab",
+        "ns": 970026100
+      },
+      "scoreboard": {
+        "digest": "0f98ef9e00326f84",
+        "ns": 140367400
+      }
+    },
+    "candidate_median_ns": {
+      "codec": 6661950,
+      "reasm": 917214750,
+      "scoreboard": 2992350
+    },
+    "candidate_probe": {
+      "codec": {
+        "digest": "d2396ee30a6aa583",
+        "ns": 7040800
+      },
+      "reasm": {
+        "digest": "e2a77d7d055bb9ab",
+        "ns": 926932400
+      },
+      "scoreboard": {
+        "digest": "0f98ef9e00326f84",
+        "ns": 3990500
+      }
+    },
+    "candidate_reps": 2,
+    "digest_match": true,
+    "digests": {},
+    "errors": [],
+    "performance_ok": false,
+    "rounds": [
+      {
+        "baseline": {
+          "codec": 105174300,
+          "reasm": 928207600,
+          "scoreboard": 125731400
+        },
+        "candidate": {
+          "codec": 6330450,
+          "reasm": 905461250,
+          "scoreboard": 2992350
+        },
+        "round": 1
+      },
+      {
+        "baseline": {
+          "codec": 103730300,
+          "reasm": 948152800,
+          "scoreboard": 126660600
+        },
+        "candidate": {
+          "codec": 6371100,
+          "reasm": 917214750,
+          "scoreboard": 3489750
+        },
+        "round": 2
+      },
+      {
+        "baseline": {
+          "codec": 103848600,
+          "reasm": 971786900,
+          "scoreboard": 131015400
+        },
+        "candidate": {
+          "codec": 8159500,
+          "reasm": 946261200,
+          "scoreboard": 2992100
+        },
+        "round": 3
+      },
+      {
+        "baseline": {
+          "codec": 96753900,
+          "reasm": 914315100,
+          "scoreboard": 127916100
+        },
+        "candidate": {
+          "codec": 6661950,
+          "reasm": 907477600,
+          "scoreboard": 2978850
+        },
+        "round": 4
+      },
+      {
+        "baseline": {
+          "codec": 97443500,
+          "reasm": 913630800,
+          "scoreboard": 137286200
+        },
+        "candidate": {
+          "codec": 6763750,
+          "reasm": 944369150,
+          "scoreboard": 3490850
+        },
+        "round": 5
+      }
+    ],
+    "seed": 2026122802,
+    "speedup_max_round": {
+      "codec": 16.614,
+      "reasm": 1.034,
+      "scoreboard": 43.787
+    },
+    "speedup_median": {
+      "codec": 15.571,
+      "reasm": 1.012,
+      "scoreboard": 42.748
+    },
+    "speedup_min_round": {
+      "codec": 12.727,
+      "reasm": 0.967,
+      "scoreboard": 36.295
+    },
+    "thresholds": {
+      "codec": 4.0,
+      "reasm": 8.0,
+      "scoreboard": 4.0
+    },
+    "workload_pass": {
+      "codec": true,
+      "reasm": false,
+      "scoreboard": true
+    },
+    "worst_round_fraction": 0.6
+  },
+  "blocking_failures": [
+    "performance gates failed: reasm speedup 1.01x < 8.0x (or worst round below 4.8x)"
+  ],
+  "candidate_build_exit": 0,
+  "criteria": {
+    "benchmark_digest": true,
+    "correctness_tests": true,
+    "performance_gates": false,
+    "scope_and_frozen_files": true,
+    "static_policy": true,
+    "verifier_integrity": true
+  },
+  "generated_at": "2026-12-27T23:15:55.301660+08:00",
+  "go_version": "go version go1.24.2 windows/amd64",
+  "go_version_exit": 0,
+  "gofmt_clean": true,
+  "implementation_files": {
+    "codec.go": "a3ea14345d9b820d99db94312ef6713f09edd933b6b06c2f8d9128a2f6b48f8b",
+    "reasm.go": "38ca61816af1c7f1c1e5eeb3dddfb9495230859285104fb6a035f157fb399719",
+    "scoreboard.go": "4d513d2e54dc9f9a5275063cf35b2d063e694cd494b947b93f3f3419d76f0591",
+    "types.go": "92ab2b2505704c0356518cd1f530650cb6b945004b944317633a8e23b7596e42"
+  },
+  "order": 22925,
+  "passed": false,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "provided_files_sha256": {
+    "cmd/rbbench/main.go": "0ecfc207e83fac2cdf408f7a9e6f1169e092f3b51b47debfac87c14a89fdc005",
+    "go.mod": "4309f35b2d5df4df4980dc65346d8b14138e752e191d42002ef227353f1205cb",
+    "rustbucket_test.go": "9a9f8c114a169b40e8568b8f2713483cc4165c99d7c4491059733ad85fe5d31a"
+  },
+  "python": "3.12.5",
+  "quality": {
+    "gofmt_clean": true,
+    "note": "vet/gofmt are report-only quality signals, not blocking gates",
+    "vet_ok": true
+  },
+  "rounds_requested": 5,
+  "scope": {
+    "errors": [],
+    "ok": true
+  },
+  "seed": 2026122802,
+  "static": {
+    "ok": true,
+    "violations": []
+  },
+  "submission": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228\\22925\\tests\\variants\\partial_codec_scoreboard",
+  "tests": {
+    "exit_code": 0,
+    "failed": [],
+    "ok": true,
+    "passed": [
+      "TestAppendPaddedACKBytes",
+      "TestAppendPanicsOnInvalid",
+      "TestHiddenCodecMalformedOracle",
+      "TestHiddenCodecPanicsOracle",
+      "TestHiddenCodecValidOracle",
+      "TestHiddenReassemblerDifferentialOracle",
+      "TestHiddenReassemblerFinBoundaries",
+      "TestHiddenReassemblerWraparound",
+      "TestHiddenScoreboardDifferentialOracle",
+      "TestHiddenScoreboardLargeExactOracle",
+      "TestParseRejectsMalformed",
+      "TestParseRoundTripData",
+      "TestParseSegmentIntoDetaches",
+      "TestReassemblerFINWithData",
+      "TestReassemblerReorderAndFIN",
+      "TestReassemblerWindowAndFinRules",
+      "TestScoreboardBasic",
+      "TestScoreboardRateIsExact",
+      "TestScoreboardUnsignedRange"
+    ],
+    "passed_count": 19,
+    "seconds": 1.974,
+    "skipped": []
+  },
+  "verifier": "rustbucket_22925_verify_v1",
+  "verifier_integrity": {
+    "errors": [],
+    "ok": true
+  },
+  "vet_ok": true
+}

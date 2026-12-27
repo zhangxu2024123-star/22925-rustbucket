@@ -1,0 +1,238 @@
+{
+  "counts": {
+    "external_model_trials": 0,
+    "failed": 3,
+    "passed": 2,
+    "total_verifier_runs": 5
+  },
+  "limitations": [
+    "No external model/GLM trial result exists yet for this order; solver-only zip was handed to the lead for a real external trial.",
+    "Verifier was run natively on Windows with Go 1.24.2 only; no Linux/VM/Docker run was performed.",
+    "Speedups are from one machine and vary with CPU/load; the verifier always re-measures the frozen baseline in the same session."
+  ],
+  "note": "Internal local verifier runs; not external model trials.",
+  "official_command": "py -3 verifier/verify.py --submission <module-root> --rounds 5 --json <report.json> --log-dir <logs-dir>",
+  "order": 22925,
+  "runs": {
+    "alternative_correct": {
+      "aggregate_speedup": 127.121,
+      "baseline_median_ns": {
+        "codec": 101175400,
+        "reasm": 963324700,
+        "scoreboard": 133644100
+      },
+      "blocking_failures": [],
+      "candidate_median_ns": {
+        "codec": 6612212,
+        "reasm": 366287,
+        "scoreboard": 2618025
+      },
+      "candidate_reps": 8,
+      "criteria": {
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": true,
+      "speedup_median": {
+        "codec": 15.301,
+        "reasm": 2629.972,
+        "scoreboard": 51.048
+      },
+      "speedup_min_round": {
+        "codec": 13.904,
+        "reasm": 2534.551,
+        "scoreboard": 44.417
+      },
+      "tests_failed": [],
+      "tests_passed_count": 19,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "fast_wrong_scoreboard_clip": {
+      "aggregate_speedup": 254.438,
+      "baseline_median_ns": {
+        "codec": 105283500,
+        "reasm": 939958500,
+        "scoreboard": 134283200
+      },
+      "blocking_failures": [
+        "public or hidden oracle tests failed (exit=1, failed=['TestHiddenScoreboardDifferentialOracle', 'TestHiddenScoreboardLargeExactOracle'])"
+      ],
+      "candidate_median_ns": {
+        "codec": 6550685,
+        "reasm": 49885,
+        "scoreboard": 2468800
+      },
+      "candidate_reps": 20,
+      "criteria": {
+        "benchmark_digest": true,
+        "correctness_tests": false,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "speedup_median": {
+        "codec": 16.072,
+        "reasm": 18842.508,
+        "scoreboard": 54.392
+      },
+      "speedup_min_round": {
+        "codec": 15.642,
+        "reasm": 17629.796,
+        "scoreboard": 44.938
+      },
+      "tests_failed": [
+        "TestHiddenScoreboardDifferentialOracle",
+        "TestHiddenScoreboardLargeExactOracle"
+      ],
+      "tests_passed_count": 17,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "partial_codec_scoreboard": {
+      "aggregate_speedup": 8.766,
+      "baseline_median_ns": {
+        "codec": 103730300,
+        "reasm": 928207600,
+        "scoreboard": 127916100
+      },
+      "blocking_failures": [
+        "performance gates failed: reasm speedup 1.01x < 8.0x (or worst round below 4.8x)"
+      ],
+      "candidate_median_ns": {
+        "codec": 6661950,
+        "reasm": 917214750,
+        "scoreboard": 2992350
+      },
+      "candidate_reps": 2,
+      "criteria": {
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": false,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "speedup_median": {
+        "codec": 15.571,
+        "reasm": 1.012,
+        "scoreboard": 42.748
+      },
+      "speedup_min_round": {
+        "codec": 12.727,
+        "reasm": 0.967,
+        "scoreboard": 36.295
+      },
+      "tests_failed": [],
+      "tests_passed_count": 19,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "reference": {
+      "aggregate_speedup": 245.745,
+      "baseline_median_ns": {
+        "codec": 100133200,
+        "reasm": 921472200,
+        "scoreboard": 126242300
+      },
+      "blocking_failures": [],
+      "candidate_median_ns": {
+        "codec": 6436215,
+        "reasm": 49880,
+        "scoreboard": 2444890
+      },
+      "candidate_reps": 20,
+      "criteria": {
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": true,
+      "speedup_median": {
+        "codec": 15.558,
+        "reasm": 18473.781,
+        "scoreboard": 51.635
+      },
+      "speedup_min_round": {
+        "codec": 14.813,
+        "reasm": 18188.011,
+        "scoreboard": 49.838
+      },
+      "tests_failed": [],
+      "tests_passed_count": 19,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "starter": {
+      "aggregate_speedup": 1.015,
+      "baseline_median_ns": {
+        "codec": 100695100,
+        "reasm": 917717700,
+        "scoreboard": 126883900
+      },
+      "blocking_failures": [
+        "performance gates failed: codec speedup 1.04x < 4.0x (or worst round below 2.4x); reasm speedup 1.00x < 8.0x (or worst round below 4.8x); scoreboard speedup 1.00x < 4.0x (or worst round below 2.4x); aggregate geomean 1.01x < 5.0x"
+      ],
+      "candidate_median_ns": {
+        "codec": 96901300,
+        "reasm": 916533900,
+        "scoreboard": 126352200
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": false,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "speedup_median": {
+        "codec": 1.039,
+        "reasm": 1.001,
+        "scoreboard": 1.004
+      },
+      "speedup_min_round": {
+        "codec": 0.997,
+        "reasm": 0.991,
+        "scoreboard": 0.996
+      },
+      "tests_failed": [],
+      "tests_passed_count": 19,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    }
+  },
+  "schema": 1
+}

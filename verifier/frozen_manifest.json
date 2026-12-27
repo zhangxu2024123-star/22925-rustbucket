@@ -1,0 +1,17 @@
+{
+    "order":  22925,
+    "schema":  1,
+    "note":  "SHA-256 of frozen verifier inputs; verify.py validates these when this file is present.",
+    "files":  {
+                  "baseline/codec.go":  "1cb4e850b810c3fa9fd480a6f010e42219be3749cb0d189e1f044d3c447bb0bc",
+                  "baseline/go.mod":  "4309f35b2d5df4df4980dc65346d8b14138e752e191d42002ef227353f1205cb",
+                  "baseline/reasm.go":  "38ca61816af1c7f1c1e5eeb3dddfb9495230859285104fb6a035f157fb399719",
+                  "baseline/scoreboard.go":  "9715cbbdcd56c776d7eb577dac77290b56e8b318f74e1e9113999a0b4a778c40",
+                  "baseline/types.go":  "92ab2b2505704c0356518cd1f530650cb6b945004b944317633a8e23b7596e42",
+                  "public_test.go":  "9a9f8c114a169b40e8568b8f2713483cc4165c99d7c4491059733ad85fe5d31a",
+                  "public_bench_main.go":  "0ecfc207e83fac2cdf408f7a9e6f1169e092f3b51b47debfac87c14a89fdc005",
+                  "tests/hidden_test.go":  "3dc7b017049be754fb00990b2e62ffc63c1bb024c1a7a3948aa5b0f4077d81e8",
+                  "bench/main.go":  "d6301f50992a9f1bd43d43b7d6b781764f583bc355a25f8759e5c6e276dbf3c0",
+                  "verify.py":  "67d770d2315c7902a83b4c09aca0e5354ceae59949975a55f2ec042aeff42bae"
+              }
+}

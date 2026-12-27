@@ -1,0 +1,3 @@
+{"workload":"codec","ns":6371100,"digest":"d2396ee30a6aa583","seed":2026122802,"reps":2}
+{"workload":"reasm","ns":917214750,"digest":"e2a77d7d055bb9ab","seed":2026122802,"reps":2}
+{"workload":"scoreboard","ns":3489750,"digest":"0f98ef9e00326f84","seed":2026122802,"reps":2}

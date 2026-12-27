@@ -1,0 +1,16 @@
+﻿order 22925 rustbucket - evidence machine snapshot
+captured: 2026-12-27 23:12:32 +08:00
+OS: Microsoft Windows NT 10.0.19045.0
+machine: DESKTOP-L6SUDVT
+cpu_count: 12
+processor: Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz
+ram_bytes: 34267480064
+cwd: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228\22925
+
+go: go version go1.24.2 windows/amd64
+GOTOOLCHAIN: auto
+GOOS/GOARCH: windows/amd64
+CGO_ENABLED: 0
+python (python): Python 3.7.7
+python (py -3): Python 3.12.5
+verifier runs were native Windows; no VM/Linux run and no Docker run were performed for this order.

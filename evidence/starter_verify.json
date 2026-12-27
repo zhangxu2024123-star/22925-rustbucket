@@ -1,0 +1,227 @@
+{
+  "_baseline_warmup_ok": true,
+  "baseline_build_exit": 0,
+  "benchmark": {
+    "aggregate_speedup": 1.015,
+    "aggregate_threshold": 5.0,
+    "baseline_median_ns": {
+      "codec": 100695100,
+      "reasm": 917717700,
+      "scoreboard": 126883900
+    },
+    "baseline_warmup": {
+      "codec": {
+        "digest": "d2396ee30a6aa583",
+        "ns": 147805400
+      },
+      "reasm": {
+        "digest": "e2a77d7d055bb9ab",
+        "ns": 1035954500
+      },
+      "scoreboard": {
+        "digest": "0f98ef9e00326f84",
+        "ns": 127385100
+      }
+    },
+    "candidate_median_ns": {
+      "codec": 96901300,
+      "reasm": 916533900,
+      "scoreboard": 126352200
+    },
+    "candidate_probe": {
+      "codec": {
+        "digest": "d2396ee30a6aa583",
+        "ns": 103041300
+      },
+      "reasm": {
+        "digest": "e2a77d7d055bb9ab",
+        "ns": 926817100
+      },
+      "scoreboard": {
+        "digest": "0f98ef9e00326f84",
+        "ns": 127541200
+      }
+    },
+    "candidate_reps": 1,
+    "digest_match": true,
+    "digests": {},
+    "errors": [],
+    "performance_ok": false,
+    "rounds": [
+      {
+        "baseline": {
+          "codec": 110811800,
+          "reasm": 933220600,
+          "scoreboard": 126883900
+        },
+        "candidate": {
+          "codec": 96822700,
+          "reasm": 915947000,
+          "scoreboard": 126352200
+        },
+        "round": 1
+      },
+      {
+        "baseline": {
+          "codec": 107157700,
+          "reasm": 917717700,
+          "scoreboard": 126688900
+        },
+        "candidate": {
+          "codec": 96700800,
+          "reasm": 915645500,
+          "scoreboard": 125229900
+        },
+        "round": 2
+      },
+      {
+        "baseline": {
+          "codec": 97369900,
+          "reasm": 917336000,
+          "scoreboard": 133640100
+        },
+        "candidate": {
+          "codec": 97631800,
+          "reasm": 916533900,
+          "scoreboard": 126268500
+        },
+        "round": 3
+      },
+      {
+        "baseline": {
+          "codec": 97016700,
+          "reasm": 921497200,
+          "scoreboard": 132091800
+        },
+        "candidate": {
+          "codec": 96901300,
+          "reasm": 918622200,
+          "scoreboard": 126689800
+        },
+        "round": 4
+      },
+      {
+        "baseline": {
+          "codec": 100695100,
+          "reasm": 914975400,
+          "scoreboard": 126800700
+        },
+        "candidate": {
+          "codec": 100352100,
+          "reasm": 923647100,
+          "scoreboard": 127292600
+        },
+        "round": 5
+      }
+    ],
+    "seed": 2026122802,
+    "speedup_max_round": {
+      "codec": 1.144,
+      "reasm": 1.019,
+      "scoreboard": 1.058
+    },
+    "speedup_median": {
+      "codec": 1.039,
+      "reasm": 1.001,
+      "scoreboard": 1.004
+    },
+    "speedup_min_round": {
+      "codec": 0.997,
+      "reasm": 0.991,
+      "scoreboard": 0.996
+    },
+    "thresholds": {
+      "codec": 4.0,
+      "reasm": 8.0,
+      "scoreboard": 4.0
+    },
+    "workload_pass": {
+      "codec": false,
+      "reasm": false,
+      "scoreboard": false
+    },
+    "worst_round_fraction": 0.6
+  },
+  "blocking_failures": [
+    "performance gates failed: codec speedup 1.04x < 4.0x (or worst round below 2.4x); reasm speedup 1.00x < 8.0x (or worst round below 4.8x); scoreboard speedup 1.00x < 4.0x (or worst round below 2.4x); aggregate geomean 1.01x < 5.0x"
+  ],
+  "candidate_build_exit": 0,
+  "criteria": {
+    "benchmark_digest": true,
+    "correctness_tests": true,
+    "performance_gates": false,
+    "scope_and_frozen_files": true,
+    "static_policy": true,
+    "verifier_integrity": true
+  },
+  "generated_at": "2026-12-27T23:15:07.318168+08:00",
+  "go_version": "go version go1.24.2 windows/amd64",
+  "go_version_exit": 0,
+  "gofmt_clean": true,
+  "implementation_files": {
+    "codec.go": "1cb4e850b810c3fa9fd480a6f010e42219be3749cb0d189e1f044d3c447bb0bc",
+    "reasm.go": "38ca61816af1c7f1c1e5eeb3dddfb9495230859285104fb6a035f157fb399719",
+    "scoreboard.go": "9715cbbdcd56c776d7eb577dac77290b56e8b318f74e1e9113999a0b4a778c40",
+    "types.go": "92ab2b2505704c0356518cd1f530650cb6b945004b944317633a8e23b7596e42"
+  },
+  "order": 22925,
+  "passed": false,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "provided_files_sha256": {
+    "cmd/rbbench/main.go": "0ecfc207e83fac2cdf408f7a9e6f1169e092f3b51b47debfac87c14a89fdc005",
+    "go.mod": "4309f35b2d5df4df4980dc65346d8b14138e752e191d42002ef227353f1205cb",
+    "rustbucket_test.go": "9a9f8c114a169b40e8568b8f2713483cc4165c99d7c4491059733ad85fe5d31a"
+  },
+  "python": "3.12.5",
+  "quality": {
+    "gofmt_clean": true,
+    "note": "vet/gofmt are report-only quality signals, not blocking gates",
+    "vet_ok": true
+  },
+  "rounds_requested": 5,
+  "scope": {
+    "errors": [],
+    "ok": true
+  },
+  "seed": 2026122802,
+  "static": {
+    "ok": true,
+    "violations": []
+  },
+  "submission": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228\\22925\\starter",
+  "tests": {
+    "exit_code": 0,
+    "failed": [],
+    "ok": true,
+    "passed": [
+      "TestAppendPaddedACKBytes",
+      "TestAppendPanicsOnInvalid",
+      "TestHiddenCodecMalformedOracle",
+      "TestHiddenCodecPanicsOracle",
+      "TestHiddenCodecValidOracle",
+      "TestHiddenReassemblerDifferentialOracle",
+      "TestHiddenReassemblerFinBoundaries",
+      "TestHiddenReassemblerWraparound",
+      "TestHiddenScoreboardDifferentialOracle",
+      "TestHiddenScoreboardLargeExactOracle",
+      "TestParseRejectsMalformed",
+      "TestParseRoundTripData",
+      "TestParseSegmentIntoDetaches",
+      "TestReassemblerFINWithData",
+      "TestReassemblerReorderAndFIN",
+      "TestReassemblerWindowAndFinRules",
+      "TestScoreboardBasic",
+      "TestScoreboardRateIsExact",
+      "TestScoreboardUnsignedRange"
+    ],
+    "passed_count": 19,
+    "seconds": 2.057,
+    "skipped": []
+  },
+  "verifier": "rustbucket_22925_verify_v1",
+  "verifier_integrity": {
+    "errors": [],
+    "ok": true
+  },
+  "vet_ok": true
+}
